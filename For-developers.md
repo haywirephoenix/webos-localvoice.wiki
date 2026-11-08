@@ -26,7 +26,7 @@ pip install ziglang
 python tools/build.py
 ```
 
-`tools/build.py` downloads the engine and libraries into `.cache`, checks each against a pinned SHA-256, compiles `native/lvengine.c` for 32-bit ARM, and writes `dist/com.haywire.localvoice_<version>_all.ipk`. It also writes the release manifest and `docs/apps.json`, the Homebrew Channel repository. Their checksum is of that build, so publish the IPK from the same run. `--sources` copies the source of the bundled GPL and LGPL libraries to `dist/sources`, to attach to the release.
+`tools/build.py` downloads the engine and libraries into `.cache`, checks each against a pinned SHA-256, compiles `native/lvengine.c` for 32-bit ARM, and writes `dist/com.haywire.localvoice_<version>_all.ipk`. It also writes the release manifest and `docs/apps.json`, the older Homebrew Channel repository. After a release, run `python tools/update.py` in [webos-homebrew](https://github.com/haywirephoenix/webos-homebrew) to update the main one. Their checksum is of that build, so publish the IPK from the same run. `--sources` copies the source of the bundled GPL and LGPL libraries to `dist/sources`, to attach to the release.
 
 ## Testing
 

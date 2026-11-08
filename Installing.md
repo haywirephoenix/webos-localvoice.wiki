@@ -4,7 +4,7 @@ Local Voice needs a rooted TV with the [Homebrew Channel](https://github.com/web
 
 ## Install
 
-1. In Homebrew Channel, open **Settings**, choose **Add repository** and enter `https://haywirephoenix.github.io/webos-localvoice/apps.json`.
+1. In Homebrew Channel, open **Settings**, choose **Add repository** and enter `https://haywirephoenix.github.io/webos-homebrew/apps.json`. It also lists [Tailscale](https://github.com/haywirephoenix/webos-tailscale). The older address, `https://haywirephoenix.github.io/webos-localvoice/apps.json`, still works.
 2. Install **Local Voice** from the list of apps.
 3. Open **Local Voice** and choose **Turn on**.
 4. Choose **Speech models** and download one. Moonshine tiny-en is the better first choice. See [[Speech models]].
