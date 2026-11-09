@@ -4,10 +4,15 @@ Local Voice comes with no speech model. Choose **Speech models** on its page to 
 
 | Model | Download | On disk | Memory | Speed on an LG BX |
 |---|---|---|---|---|
+| Parakeet TDT 110M (quantized) | 108 MB | 131 MB | about 190 MB | about 0.9 s per second of speech |
 | Moonshine tiny-en (quantized) | 30 MB | 44 MB | about 120 MB | about 0.5 s per second of speech |
 | Moonshine base-en (quantized) | 111 MB | 141 MB | about 320 MB | about 0.9 s per second of speech |
 
-**Moonshine tiny-en is the better first choice.** Base is larger and slower, and in testing it often returned nothing for a quiet voice, although it may get some short or unusual words right that tiny gets wrong.
+**Parakeet is the best first choice.** In testing on the remote's microphone it got every phrase right, and it never repeats words. It takes about 14 s to load, and about 1 s longer than Moonshine tiny-en to recognise a phrase.
+
+**Moonshine tiny-en** is the smallest and fastest. It sometimes repeats a short word ("settings settings"); Local Voice removes most of these repeats. **Moonshine base-en** is larger and slower, repeats short words too, and in testing it often returned nothing for a quiet voice.
+
+Parakeet is by NVIDIA, under the CC BY 4.0 licence. Moonshine is under the MIT licence.
 
 ## Downloading
 
@@ -29,4 +34,4 @@ In `/media/developer/localvoice/models`, outside the app, so they survive update
 
 ## Why the list is fixed
 
-Only the models in Local Voice's own list, `app/models.json`, can be downloaded. You cannot add your own address. The recogniser runs as root and reads these files, so a file from anywhere else could run anything on the TV. It also only understands Moonshine models. New models are added to the list in new releases.
+Only the models in Local Voice's own list, `app/models.json`, can be downloaded. You cannot add your own address. The recogniser runs as root and reads these files, so a file from anywhere else could run anything on the TV. It also only understands the kinds of model in the list: Moonshine and Parakeet. New models are added to the list in new releases.

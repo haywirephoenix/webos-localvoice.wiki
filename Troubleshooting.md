@@ -24,5 +24,8 @@ With **Hold**, a quick press does nothing: hold it. Check that **Microphone butt
 **Words are not typed into a text box**
 The box must be selected, with the on-screen keyboard showing. If the card appeared rather than a toast, the box was not detected.
 
+**Words are not typed into Kodi**
+Open Kodi's keyboard first. If the card says to turn on remote control, in Kodi open **Settings > Services > Control** and turn on **Allow remote control from applications on this system**.
+
 **Still stuck**
 Turn on **Debug log**, try again, and include `/tmp/localvoice/log.txt` in an [issue](https://github.com/haywirephoenix/webos-localvoice/issues). It contains what you said, so read it first, and turn the debug log off afterwards to delete it.

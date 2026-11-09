@@ -6,7 +6,7 @@ Web apps ask the TV's browser engine for speech recognition, and the engine call
 2. The service opens the remote's microphone through LG's own `voiceinput`, and reads 16 kHz audio a tenth of a second at a time.
 3. It compares how loud each tenth is with the speech level, to tell speech from quiet. A held press listens until it is let go. Otherwise listening stops after 1.2 s of quiet, after 7 s with no speech, or at about 10 s.
 4. A soft voice is raised to a normal level, and Moonshine, through sherpa-onnx, turns the audio into text on the TV.
-5. An app that asked receives the text as its speech result. Otherwise it is typed through LG's input service, or sent to YouTube as a search.
+5. An app that asked receives the text as its speech result. Otherwise it is typed through LG's input service, sent to Kodi's keyboard through Kodi's remote control on this TV (port 9090), or sent to YouTube as a search.
 
 ## Taking over LG's service
 

@@ -17,6 +17,7 @@ Pressing the button while a phrase is being listened to or recognised cancels it
 ## Where the words go
 
 - **A selected text box:** the words are typed in, followed by Enter. A toast shows **Listening** instead of the card, because any new window would close the on-screen keyboard and the box could no longer take text.
+- **Kodi:** it draws its own keyboard, so Local Voice types into it through Kodi's remote control and leaves it open, so you can check the words before choosing Done. In Kodi, turn on **Settings > Services > Control > Allow remote control from applications on this system**. The keyboard must be open.
 - **YouTube:** its search box is not a real text box, so Local Voice starts a search. YouTube reloads to do this.
 - **An app's own microphone button,** such as YouTube's: the words go to that app as its speech result, one phrase per press.
 - **Anywhere else:** the card shows the words and says no text box is selected.
