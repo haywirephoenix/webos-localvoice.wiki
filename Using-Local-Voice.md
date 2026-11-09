@@ -37,7 +37,8 @@ A card at the bottom of the screen shows what voice is doing, over whatever app 
 - **Speech models:** see [[Speech models]].
 - **Try it:** a level meter, with a mark at the speech level, and a box that shows your words without bringing up the keyboard.
 - **Set up microphone:** your next phrase sets the speech level. Hold the button, wait two seconds, say a sentence in your normal voice and let go. The level is set halfway between the room and your voice.
-- **- and +:** change the speech level by about a tenth. A lower level picks up a quieter voice. It goes from 100 to 3000, and starts at 150.
+- **- and +:** change the speech level by about a tenth. A lower level picks up a quieter voice. It goes from 10 to 3000, and starts at 150.
 - **Debug log:** see [[Privacy and logging]].
+- **Compatibility:** sends an anonymous report of how Local Voice works on this TV. Tick what's true and press **Send**; the form closes by itself once it's sent. One report per version. What it holds is in [[Privacy and logging]].
 
 Use the arrow keys to move between buttons and OK to press one.

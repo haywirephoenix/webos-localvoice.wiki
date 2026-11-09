@@ -2,7 +2,7 @@
 
 Speech recognition that runs on a rooted LG webOS TV. The remote's microphone button, and apps with their own such as YouTube, get their text from a model on the TV instead of LG's cloud service. Audio is never saved or sent anywhere.
 
-Tested on one TV so far: an OLED55BX6LB on webOS 5.4.3 with an MR20 remote. Other models are untested.
+Looking for testers! Built on an OLED55BX6LB on webOS 5.4.3 with an MR20 remote. If you try it on another TV, send a report from the app's **Compatibility** card: it's anonymous, and the results go in the [compatibility table](https://github.com/haywirephoenix/webos-localvoice/blob/main/COMPATIBILITY.md).
 
 ## Pages
 
