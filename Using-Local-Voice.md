@@ -24,12 +24,14 @@ Pressing the button while a phrase is being listened to or recognised cancels it
 
 ## The card
 
-A card at the bottom of the screen shows what voice is doing, over whatever app is open, without taking focus from it.
+An orb at the bottom of the screen shows what voice is doing, over whatever app is open, without taking focus from it.
 
-- **Listening:** bars follow how loud your voice is. White is below the speech level, green above it, and red when loud.
-- **Recognising:** the bars pulse blue.
-- **Heard:** your words, with green bars.
+- **Listening:** the orb rests until your voice reaches the speech level, then follows how loud it is.
+- **Recognising:** the orb turns to its thinking look.
+- **Heard:** your words, as the orb shrinks away.
 - **A problem:** such as **Nothing heard**.
+
+The orb is [AI-Orb](https://github.com/weeeha/AI-Orb) by Nick Vyhouski (weeeha), an audio-reactive orb for voice interfaces, under the MIT licence. Thank you! Local Voice uses a plain-JavaScript build of it, from the `local-voice` branch of [haywirephoenix/AI-Orb](https://github.com/haywirephoenix/AI-Orb/tree/local-voice), so that it runs on webOS 5's browser engine.
 
 ## The app's page
 
