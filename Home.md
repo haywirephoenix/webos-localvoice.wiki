@@ -7,7 +7,7 @@ Looking for testers! Built on an OLED55BX6LB on webOS 5.4.3 with an MR20 remote.
 ## Pages
 
 - [[Installing]]: install, update, uninstall, and working alongside lifesgoodwithoutspying
-- [[Using Local Voice]]: the microphone button, text boxes, YouTube, the card and the settings page
+- [[Using Local Voice]]: the microphone button, text boxes, YouTube, the orb and the settings page
 - [[Speech models]]: choosing, downloading and deleting models
 - [[Privacy and logging]]: what stays on the TV, what is logged, and the debug log
 - [[Troubleshooting]]: when voice is blocked, hears nothing or gets words wrong

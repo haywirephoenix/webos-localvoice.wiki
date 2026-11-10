@@ -16,22 +16,30 @@ Pressing the button while a phrase is being listened to or recognised cancels it
 
 ## Where the words go
 
-- **A selected text box:** the words are typed in, followed by Enter. A toast shows **Listening** instead of the card, because any new window would close the on-screen keyboard and the box could no longer take text.
+- **A selected text box:** the words are typed in, followed by Enter. A toast shows **Listening** instead of the orb, because any new window would close the on-screen keyboard and the box could no longer take text.
 - **Kodi:** it draws its own keyboard, so Local Voice types into it through Kodi's remote control and leaves it open, so you can check the words before choosing Done. In Kodi, turn on **Settings > Services > Control > Allow remote control from applications on this system**. The keyboard must be open.
 - **YouTube:** its search box is not a real text box, so Local Voice starts a search. YouTube reloads to do this.
 - **An app's own microphone button,** such as YouTube's: the words go to that app as its speech result, one phrase per press.
-- **Anywhere else:** the card shows the words and says no text box is selected.
+- **Anywhere else:** the orb shows the words and says no text box is selected.
 
-## The card
+## The orb
 
-An orb at the bottom of the screen shows what voice is doing, over whatever app is open, without taking focus from it.
+When you press the microphone button, an orb grows at the bottom of the screen and shows what voice is doing, over whatever app is open, without taking focus from it.
 
-- **Listening:** the orb rests until your voice reaches the speech level, then follows how loud it is.
-- **Recognising:** the orb turns to its thinking look.
-- **Heard:** your words, as the orb shrinks away.
-- **A problem:** such as **Nothing heard**.
+- **Listening:** the orb rests until your voice reaches the speech level, then swells and brightens with how loud you are, turning red when very loud.
+- **Recognising:** the orb changes to its thinking colours while the words are worked out.
+- **Heard:** your words appear as the orb shrinks away.
+- **A problem:** the orb turns crimson with a message such as **Not enough free memory**, or pale when nothing was heard.
 
-The orb is [AI-Orb](https://github.com/weeeha/AI-Orb) by Nick Vyhouski (weeeha), an audio-reactive orb for voice interfaces, under the MIT licence. Thank you! Local Voice uses a plain-JavaScript build of it, from the `local-voice` branch of [haywirephoenix/AI-Orb](https://github.com/haywirephoenix/AI-Orb/tree/local-voice), so that it runs on webOS 5's browser engine.
+The orb is based on [AI-Orb](https://github.com/weeeha/AI-Orb) by Nick Vyhouski (weeeha), an audio-reactive orb for voice interfaces, under the MIT licence. Thank you! Local Voice uses it with many changes, on the [`local-voice` branch](https://github.com/haywirephoenix/AI-Orb/tree/local-voice) of a fork:
+
+- One finish, the vessel, with an outer ring whose size, fade, strength and colour can be set.
+- A look of its own for each state, easing between them, and a response to how loud you are that fades to red when loud.
+- **Error** and **No input** states.
+- A see-through body, so the app beneath shows through.
+- A grow and shrink animation as it shows and hides.
+- A framework-free core and a plain-JavaScript build, without React, that runs on webOS 5's browser engine.
+- A reworked playground, which exports the look Local Voice uses.
 
 ## The app's page
 

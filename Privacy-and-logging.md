@@ -4,7 +4,7 @@
 
 - Audio stays in memory and is dropped after each phrase. It is never saved or sent anywhere.
 - Recognition runs on the TV. Local Voice only goes online to download a speech model you chose, from the address shown in **Speech models**, to read the number of compatibility reports for its card, and to send a compatibility report when you press **Send**.
-- The words you said are kept for 30 seconds in a file only root can read, so that the card and the app's page can show them, and then deleted. They are never put in launch parameters, which the TV writes to its system log.
+- The words you said are kept for 30 seconds in a file only root can read, so that the orb and the app's page can show them, and then deleted. They are never put in launch parameters, which the TV writes to its system log.
 
 ## Compatibility reports
 

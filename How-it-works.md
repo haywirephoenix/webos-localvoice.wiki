@@ -12,9 +12,9 @@ Web apps ask the TV's browser engine for speech recognition, and the engine call
 
 A bind mount hides LG's program and Local Voice's service takes its name. Nothing in the system's folders changes. The swap lasts until a reboot, and Local Voice makes it again at each boot while turned on. Turning it off gives LG's service back.
 
-## The card
+## The orb
 
-The card is a second small app, `com.haywire.localvoice.card`, with a floating window that sits above other apps without taking focus. A package can hold only one app, so Local Voice carries the card's package inside its own, installs it when turned on, and removes it when turned off.
+The orb is shown by a second small app, the card, `com.haywire.localvoice.card`, with a floating window that sits above other apps without taking focus. A package can hold only one app, so Local Voice carries the card's package inside its own, installs it when turned on, and removes it when turned off.
 
 The card and the app's page get voice levels, ten a second, by subscribing to `getVoiceUiEvents` on the service. Only levels are sent, never audio.
 
