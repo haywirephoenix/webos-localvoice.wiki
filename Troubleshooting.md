@@ -1,7 +1,10 @@
 # Troubleshooting
 
 **"Voice is blocked: this TV's microphone service is turned off"**
-Something has stopped `voiceinput`, which supplies the remote's microphone, usually a privacy tool such as lifesgoodwithoutspying's **Voice** switch. Local Voice leaves that choice alone and resumes once `voiceinput` is back. See [[Installing]].
+Something has stopped `voiceinput`, which supplies the remote's microphone, usually a privacy tool such as lifesgoodwithoutspying's **Voice** switch. Local Voice leaves that choice alone and resumes once `voiceinput` is back. With lifesgoodwithoutspying 0.12 or later, turn on both Local Voice exceptions in its **Exceptions** tab and choose **Apply changes**. See [[Installing]].
+
+**"lifesgoodwithoutspying answers for voice: allow Local Voice in its Exceptions tab"**
+lifesgoodwithoutspying's stand-in holds LG's voice service name. Turn on **Local Voice: voiceconductor** in its **Exceptions** tab, choose **Apply changes**, then turn Local Voice on again.
 
 **"Open Local Voice to download a speech model"**
 No model is on the TV, which is how Local Voice starts since 0.4.0. Download one in **Speech models**.

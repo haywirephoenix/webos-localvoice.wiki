@@ -25,6 +25,11 @@ Updates appear in Homebrew Channel. After updating, open Local Voice and turn it
 
 [lifesgoodwithoutspying](https://github.com/lewisdoesstuff/lifesgoodwithoutspying) stops LG's voice services, and its **Voice** switch also stops `voiceinput`, which supplies the remote's microphone. While `voiceinput` is stopped, Local Voice cannot hear anything. It says so on its page and when you press the microphone button, and resumes by itself once `voiceinput` is back.
 
-A **Keep microphone service** setting, which leaves `voiceinput` running while LG's other voice services stay stopped, has been written and tested in a [fork](https://github.com/haywirephoenix/lifesgoodwithoutspying/tree/voice-keep-mic). It is not in lifesgoodwithoutspying itself yet.
+Since lifesgoodwithoutspying 0.12, the two work together with **Voice** on. Local Voice asks for two exceptions, which appear in lifesgoodwithoutspying's **Exceptions** tab, both off until you turn them on:
+
+- **Local Voice: voiceinput** keeps `voiceinput` running, so the microphone works, while LG's other voice services stay stopped.
+- **Local Voice: voiceconductor** lets Local Voice answer for LG's voice service in place of lifesgoodwithoutspying's stand-in, while Local Voice is running.
+
+Turn both on, choose **Apply changes** in lifesgoodwithoutspying, then turn Local Voice on. Until both are on, Local Voice says which one it is waiting for.
 
 Local Voice never overrides that app. Turning Local Voice off leaves that app's stubs in place, and LG's service only returns if nothing else is hiding it. Turn Local Voice off before removing lifesgoodwithoutspying.
